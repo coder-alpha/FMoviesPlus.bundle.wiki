@@ -60,7 +60,7 @@ Restart PlexConnect (may not be required, but it doesn't hurt).
 
 Finally, try to access a movie that previously failed.
 
-I've also attached a modified version of the `Channels/Video.xml`. Just backup your original and copy this version to the `asset/templates/Channels/` directory.
+I've also attached a modified version of the `Channels/Video.xml`. Just backup your original and copy this version to the `asset/templates/Channels/` directory. https://github.com/coder-alpha/FMoviesPlus.bundle/issues/31
 
 
 ***
