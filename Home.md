@@ -27,7 +27,7 @@
 <ul><li>Windows</li>
 <li>Linux (Due to PMS issue - requires SSL option enabled under Channel Prefs. Also read Work In Progress below for a fix.)</li>
 <li>Mac (Due to PMS issue - requires SSL option enabled under Channel Prefs. Also read Work In Progress below for a fix.)</li>
-<li>QNAP (Most NAS are Linux based) Additional info <a href='https://forums.plex.tv/discussion/comment/1593744/#Comment_1593744'>here</a>.</li> 
+<li>QNAP (Most NAS are Linux based) Additional info <a href='https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/Misc-Info#qnap'>here</a>.</li> 
 </ul>
 
 <strong>Plex Clients Tested:</strong>
@@ -38,7 +38,7 @@
 <li>Android M (Samsung Galaxy S6)</li>
 <li>iOS (Apple iPhone6)</li>
 <li>Chromecast - <a href='http://forums.plex.tv/discussion/comment/1356843/#Comment_1356843' target ='_blank'>reported here</a></li>
-<li>PlexConnect/ATV3 - <a href='https://forums.plex.tv/discussion/comment/1487053/#Comment_1487053' target='_blank'>Tested and setup instructions here</a>
+<li>PlexConnect/ATV3 - <a href='https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/Misc-Info#plexconnect' target='_blank'>Tested and setup instructions here</a>
 </ul>
 
 <hr/>
@@ -46,7 +46,7 @@
 <p><strong>Known issues</strong>: </p>
 <ul>
 <li>If your PMS has issues with SSL - enable the 'Use Alternate SSL/TLS' option under channel prefs.</li>
-<li>Link Checker does not report correctly on non Windows OS - <a href='https://forums.plex.tv/discussion/comment/1483794/#Comment_1483794'>Fix for Ubuntu/Mac here</a></li>
+<li>Link Checker does not report correctly on non Windows OS - <a href='https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/Misc-Info#ssl'>Fix for Ubuntu/Mac here</a></li>
 <li>If the site is running slow, the Channel will crash when making lot of HTTP page requests - enable 'No Extra Info. for Nav. Pages (Speeds Up Navigation)' option under channel prefs.</li>
 <li>If the movie page returns with only the trailer or bookmark options - please visit website to confirm and then report here</li>
 <li>Links on Google 2 Server may not work on certain clients due to a cookie issue with Plex client - <a href='https://forums.plex.tv/discussion/comment/1296308/#Comment_1296308' target='_blank'>mentioned here</a>. Not yet confirmed, try it with your client. <font color='green'>Edit: This should not be an issue since the mentioned issue affects files hosted on Google drive and is not related to the types of Google server used here.</font></li>
