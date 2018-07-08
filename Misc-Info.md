@@ -2,8 +2,8 @@
 
 
 ***
-
-## Some important stuff for Non Windows OS PMS Users <a name='ssl'>
+<a name='ssl'>
+## Some important stuff for Non Windows OS PMS Users
 
 I have been aware that the LinkChecker behaves odd on PMS installed on non Windows OS. This was not a big issue by itself until I realized that the new G2G implementation is also affected by this issue and the direct link of the video file cannot be accessed due to SSL error. So, I setup VMs for Mac, Linux (Ubuntu) and FreeBSD and so far did find a solution for Mac and Linux. It seems the PMS distribution is still using unpatched OpenSSL libs. So, I followed the instruction from https://forums.plex.tv/discussion/265701/openssl-errors-when-plex-media-server-tries-to-talk-to-plex-api-or-download-codecs
 
@@ -40,6 +40,7 @@ Please be aware you are moving a Plex framework library file out of its location
 Still trying to figure out. Probably need to figure a way of installing the system OpenSSL since simply moving the two library files does not allow the PMS to start. Anyone with info. please share.
 
 ***
+<a name='plexconnect'>
 ### PlexConnect/ATV3
 
 Hey all, I'm a user of **PlexConnect** to an **ATV3** and I have been suffering "trailers is unavailable" (or something like that) when accessing many of the movies using this plugin (When selecting the source of the Movie - loading the page with the play button). Now as the movies worked without issue using the web interface on my computer, I decided to find a solution in PlexConnect. Here is the fix I used to be able to play back all the movies I've tried:
@@ -64,6 +65,7 @@ I've also attached a modified version of the `Channels/Video.xml`. Just backup y
 
 
 ***
+<a name='qnap'>
 ### QNAP NAS
 
 I had trouble getting openload and phantomjs to work. But with coder-alpha's help and other posts here I managed to get it working!
