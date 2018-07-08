@@ -3,7 +3,7 @@
 
 ***
 
-## Some important stuff for Non Windows OS PMS Users
+## Some important stuff for Non Windows OS PMS Users <a name='ssl'>
 
 I have been aware that the LinkChecker behaves odd on PMS installed on non Windows OS. This was not a big issue by itself until I realized that the new G2G implementation is also affected by this issue and the direct link of the video file cannot be accessed due to SSL error. So, I setup VMs for Mac, Linux (Ubuntu) and FreeBSD and so far did find a solution for Mac and Linux. It seems the PMS distribution is still using unpatched OpenSSL libs. So, I followed the instruction from https://forums.plex.tv/discussion/265701/openssl-errors-when-plex-media-server-tries-to-talk-to-plex-api-or-download-codecs
 
@@ -61,6 +61,21 @@ Restart PlexConnect (may not be required, but it doesn't hurt).
 Finally, try to access a movie that previously failed.
 
 I've also attached a modified version of the `Channels/Video.xml`. Just backup your original and copy this version to the `asset/templates/Channels/` directory. https://github.com/coder-alpha/FMoviesPlus.bundle/issues/31
+
+
+***
+### QNAP NAS
+
+I had trouble getting openload and phantomjs to work. But with coder-alpha's help and other posts here I managed to get it working!
+
+Things I did:
+1. Verified status of phantomjs via "check externals" -> that didn't work when using the binary from the provided Mega folder
+2. Downloaded the 32bit phantomjs binary myself -> "check externals" finally delivered an output, seemingly all fine. However playing videos still didn't work
+3. Went to the folder on my QNAP NAS and tried to execute phantomjs manually -> "cannot execute binary file"
+4. realized via "uname -r" that I actually have 64bit system running. Downloaded phantomjs 64bit binary, placed it into the folder
+5. Still had an error trying to execute. OPKG said libfontconfig is installed? Installed "ldd" on the machine -> ldd phantomjs -> libconfig not found.
+6. Realized that libfontconfig was installed in /opt/lib. Made symlink in /usr/lib.
+7. Profit! Execution works, Plex works, everything works! 
 
 
 ***
