@@ -1,0 +1,629 @@
+<html lang="en">
+  <head>
+<meta name="theme-color" content="#ffffff">
+<meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+<link rel="canonical" href="https://forums.plex.tv/t/fmovies-post-where-did-they-go/277214" />
+
+    <div id="main-outlet" class="wrap">
+      <h1>
+  FMovies Post &quot;Where did they GO?
+</h1>
+<hr>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/JohnEngland'><b itemprop='author'>JohnEngland</b></a>
+           
+           <time datetime='2018-06-29T11:02:58Z' itemprop='datePublished'>
+             2018-06-29 11:02:58 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#1</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>What happened to the fmovies post ?</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/Zablon'><b itemprop='author'>Zablon</b></a>
+           
+           <time datetime='2018-06-29T14:30:29Z' itemprop='datePublished'>
+             2018-06-29 14:30:29 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#2</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>Codes been constantly changing lately. Either coder-alpha got fed up and removed it or plex removed it. Hard to say just yet but I would guess the latter.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/sander1'><b itemprop='author'>sander1</b></a>
+           
+           <time datetime='2018-06-29T14:51:36Z' itemprop='datePublished'>
+             2018-06-29 14:51:36 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#3</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>I just learned that topics for plugins that provide access to sites that clearly provide access to content they do not own will be removed from now on.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:2'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+            <a href="https://forums.plex.tv/t/roku-just-stopped-supporting-plex-classic-6-27-2018/276783/49">Roku just stopped supporting Plex Classic 6-27-2018</a>
+            <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/coder-alpha'><b itemprop='author'>coder-alpha</b></a>
+           
+           <time datetime='2018-06-29T15:58:50Z' itemprop='datePublished'>
+             2018-06-29 15:58:50 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#4</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>Would have been nice if there was a little notice about this action and it was first passed as a new forum rule/guideline. But I can understand.</p>
+<p>The question now remains is what happens when users discuss about this or other similar channels now that there wont be an associated thread with it. Should it be removed from WebTools too where users might find it and come here for support.</p>
+<p>A lil clarity on this whole thing would be nice before all the yanking begins.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:4'>
+      <meta itemprop='interactionCount' content='UserComments:1'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/Missymusic'><b itemprop='author'>Missymusic</b></a>
+           
+           <time datetime='2018-06-29T16:28:11Z' itemprop='datePublished'>
+             2018-06-29 16:28:11 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#5</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>wow its just all gone??? and the not working primewire thread is still around?</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/NewPlaza'><b itemprop='author'>NewPlaza</b></a>
+           
+           <time datetime='2018-06-29T17:26:06Z' itemprop='datePublished'>
+             2018-06-29 17:26:06 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#6</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <aside class="quote group-ninjas" data-post="3" data-topic="277214" data-full="true">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://discourse-cdn-sjc1.com/plex/user_avatar/forums.plex.tv/sander1/40/314_1.png" class="avatar"> sander1:</div>
+<blockquote>
+<p>I just learned that topics for plugins that provide access to sites that clearly provide access to content they do not own will be removed from now on.</p>
+</blockquote>
+</aside>
+<p>Damn! Really!!? What will happen to Plex. Is it gonna be canceled?</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/kinoCharlino'><b itemprop='author'>kinoCharlino</b></a>
+           
+           <time datetime='2018-06-29T17:31:01Z' itemprop='datePublished'>
+             2018-06-29 17:31:01 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#7</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <aside class="quote no-group" data-post="4" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://discourse-cdn-sjc1.com/plex/user_avatar/forums.plex.tv/coder-alpha/40/12985_1.png" class="avatar"> coder-alpha:</div>
+<blockquote>
+<p>Would have been nice if there was a little notice about this action and it was first passed as a new forum rule/guideline. But I can understand.</p>
+</blockquote>
+</aside>
+<p>This has been part of our <a href="https://forums.plex.tv/guidelines">community guidelines</a> for some time now. In the section <strong>“Keep it tidy”:</strong></p>
+<p><code>Refrain from promoting or suggesting illegal activity. (e.g. posting methods to circumvent DRM or promote file sharing of copyrighted content)</code></p>
+<p>I’ll let <a class="mention" href="https://forums.plex.tv/u/bigwheel">@BigWheel</a> provide any further clarification.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:2'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/Zablon'><b itemprop='author'>Zablon</b></a>
+           
+           <time datetime='2018-06-29T17:34:29Z' itemprop='datePublished'>
+             2018-06-29 17:34:29 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#8</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>There’s other places to discuss. Roku’s tightening up now that they are public. I find it pretty funny since their user base that made them popular wasn’t because it could stream Netflix. Plex will follow suit (apparently). Whatever, I get it, but users will move on to other things. I just find it hypocritical because they all turned a blind eye when people were buying their stuff, and now they are trying to go legit. Good luck.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:3'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/NewPlaza'><b itemprop='author'>NewPlaza</b></a>
+           
+           <time datetime='2018-06-29T18:23:25Z' itemprop='datePublished'>
+             2018-06-29 18:23:25 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#9</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <aside class="quote group-employees" data-post="7" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://discourse-cdn-sjc1.com/plex/user_avatar/forums.plex.tv/kinocharlino/40/4861_1.png" class="avatar"> kinoCharlino:</div>
+<blockquote>
+<p>Refrain from promoting or suggesting illegal activity. (e.g. posting methods to circumvent DRM or promote file sharing of copyrighted content)</p>
+</blockquote>
+</aside>
+<p>How do you know it’s promoting or sharing of copyrighted content? Did you receive a complaint from the copyright owner?</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:1'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/kinoCharlino'><b itemprop='author'>kinoCharlino</b></a>
+           
+           <time datetime='2018-06-29T18:43:57Z' itemprop='datePublished'>
+             2018-06-29 18:43:57 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#10</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <aside class="quote group-plex-pass" data-post="9" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://avatars.discourse.org/v2/letter/n/b38774/40.png" class="avatar"> NewPlaza:</div>
+<blockquote>
+<p>How do you know it’s promoting or sharing of copyrighted content? Did you receive a complaint from the copyright owner?</p>
+</blockquote>
+</aside>
+<p>This statement refers to the exchange of information and discussion in the forums. Things like topics discussing circumventing copy protection, where to download pirated content, plugins that distribute or provide access to pirated content, etc. Any copyright owner has the ability to reach out to us with a complaint, similarly to what they can do with Youtube and other services. Some cases require investigation while others involve just clarification.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:1'>
+      <meta itemprop='interactionCount' content='UserComments:1'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/NewPlaza'><b itemprop='author'>NewPlaza</b></a>
+           
+           <time datetime='2018-06-29T18:53:02Z' itemprop='datePublished'>
+             2018-06-29 18:53:02 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#11</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <aside class="quote group-employees" data-post="10" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://discourse-cdn-sjc1.com/plex/user_avatar/forums.plex.tv/kinocharlino/40/4861_1.png" class="avatar"> kinoCharlino:</div>
+<blockquote>
+<p>This statement refers to the exchange of information and discussion in the forums.</p>
+</blockquote>
+</aside>
+<p>Ahh. I see. Thanks.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/JohnEngland'><b itemprop='author'>JohnEngland</b></a>
+           
+           <time datetime='2018-06-29T19:17:41Z' itemprop='datePublished'>
+             2018-06-29 19:17:41 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#12</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>Great… any forum that we can go to ?</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:1'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/coder-alpha'><b itemprop='author'>coder-alpha</b></a>
+           
+           <time datetime='2018-06-29T20:36:24Z' itemprop='datePublished'>
+             2018-06-29 20:36:24 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#13</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <aside class="quote group-employees" data-post="7" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://discourse-cdn-sjc1.com/plex/user_avatar/forums.plex.tv/kinocharlino/40/4861_1.png" class="avatar"> kinoCharlino:</div>
+<blockquote>
+<p>This has been part of our <a href="https://forums.plex.tv/guidelines">community guidelines </a> for some time now. In the section <strong>“Keep it tidy”:</strong></p>
+<p><code>Refrain from promoting or suggesting illegal activity. (e.g. posting methods to circumvent DRM or promote file sharing of copyrighted content)</code></p>
+</blockquote>
+</aside>
+<p>I do want to point out here that if that was the case then for a very long time Plex was doing the same. One example was the einthusan service bundle (which was not updated anymore once I developed a dedicated channel for it). There might be some very similar in the current ones, whether they work or not is besides the point here.</p>
+<p>As a matter of fact ripping a DVD/Blu-ray you own is sadly not legal (isn’t that DRM that you mention), not to mention sharing with family/friends so how does Plex explain its existence. Code by itself should not be take as such as well. The intent of the user and what his actions are should constitute that. If Google/Apple store gave the same reasoning… I hope you get my point.</p>
+<aside class="quote group-plex-pass" data-post="12" data-topic="277214" data-full="true">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://avatars.discourse.org/v2/letter/j/6de8d8/40.png" class="avatar"> JohnEngland:</div>
+<blockquote>
+<p>Great… any forum that we can go to ?</p>
+</blockquote>
+</aside>
+<p>Lets wait to get some more clarity on this, you can always head to the Github issue tracker for a channel in the mean time.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:2'>
+      <meta itemprop='interactionCount' content='UserComments:1'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/kinoCharlino'><b itemprop='author'>kinoCharlino</b></a>
+           
+           <time datetime='2018-06-29T20:42:52Z' itemprop='datePublished'>
+             2018-06-29 20:42:52 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#14</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>Plex does not touch DRM . Content going into Plex has to be DRM-free. Users are responsible for the content which they put into their Plex servers. If you require further legal clarification, I invite you to use our <a href="https://www.plex.tv/contact/">contact form</a> and select “Legal.”</p>
+<p>As for the statements in our community guidelines — they are specific to the forums.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:2'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/coder-alpha'><b itemprop='author'>coder-alpha</b></a>
+           
+           <time datetime='2018-06-29T20:44:43Z' itemprop='datePublished'>
+             2018-06-29 20:44:43 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#15</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>Exactly my point.</p>
+<blockquote>
+<p>Users are responsible for the content which they put into their Plex servers.</p>
+</blockquote>
+<p>EDIT: …content and plugins just to be clear.</p>
+<p>EDIT: I do want to mention that I hope Plex adheres to some consistency in enacting this - that’s all I’m debating here.<br>
+You cannot <a href="https://i.imgur.com/FJBQCrw.png" rel="nofollow noopener">provide support for tools like makeMVK by your own employees</a> (for ripping and do touch DRM content) because they are needed to run Plex’s core functionality i.e. centralized media library. In fact, Plex encourages ripping and since all DVD/Blu-ray are DRM protected you do need/encourage Users to do so.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:6'>
+      <meta itemprop='interactionCount' content='UserComments:1'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/JamminR'><b itemprop='author'>JamminR</b></a>
+           
+           <time datetime='2018-06-29T22:46:56Z' itemprop='datePublished'>
+             2018-06-29 22:46:56 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#16</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>Even the Plex support Wiki mentions several various tools used to circumvent DRM through out the articles. Perhaps not directly saying they do, but some are written in such a way as to be clear that’s what they do.</p>
+<p>Is Plex getting rid of it’s plug-in feature all-together? (I shudder at the thought)<br>
+Let’s face it, even most of the “supported” channels that obtain content from “free” sites often do so in a way that goes against the websites TOS (due to not including the advertising within the content pages, non-direct access, etc)</p>
+<p>EDIT - WOAH!<br>
+WebTools just got unpinned.<br>
+What the ****.</p>
+<p>I now officially feel the slight conspiracy theories in my head is becoming true.<br>
+The largest parts of why I used Plex seem now being reduced, while features I’ll never use are being added.<br>
+My tinfoil is leaking.</p>
+<p>EDIT - as did Find my plugin for support</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:2'>
+      <meta itemprop='interactionCount' content='UserComments:2'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/NewPlaza'><b itemprop='author'>NewPlaza</b></a>
+           
+           <time datetime='2018-06-29T23:04:12Z' itemprop='datePublished'>
+             2018-06-29 23:04:12 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#17</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <aside class="quote no-group" data-post="15" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://discourse-cdn-sjc1.com/plex/user_avatar/forums.plex.tv/coder-alpha/40/12985_1.png" class="avatar"> coder-alpha:</div>
+<blockquote>
+<p>n fact, Plex encourages ripping and since all DVD/Blu-ray are DRM protected you do need/encourage Users to do so.</p>
+</blockquote>
+</aside>
+<p>You will never get them to admit that, lol.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:1'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/coder-alpha'><b itemprop='author'>coder-alpha</b></a>
+           
+           <time datetime='2018-06-29T23:29:54Z' itemprop='datePublished'>
+             2018-06-29 23:29:54 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#18</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <aside class="quote group-plex-pass" data-post="16" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://discourse-cdn-sjc1.com/plex/user_avatar/forums.plex.tv/jamminr/40/4261_1.png" class="avatar"> JamminR:</div>
+<blockquote>
+<p>Let’s face it, even most of the “supported” channels that obtain content from “free” sites often do so in a way that goes against the websites TOS (due to not including the advertising within the content pages, non-direct access, etc)</p>
+</blockquote>
+</aside>
+<p>Oh definitely… here’s one example of a popular plex channel, unless they got the permission.<br>
+<div class="lightbox-wrapper"><a class="lightbox" href="https://discourse-cdn-sjc1.com/plex/uploads/default/original/3X/5/1/514b427ece978ae5e314f75ca20a253930ad53cc.png" data-download-href="https://discourse-cdn-sjc1.com/plex/uploads/default/514b427ece978ae5e314f75ca20a253930ad53cc" title="image.png" rel="nofollow noopener"><img src="https://discourse-cdn-sjc1.com/plex/uploads/default/optimized/3X/5/1/514b427ece978ae5e314f75ca20a253930ad53cc_1_690x24.png" alt="image" width="690" height="24"><div class="meta">
+<span class="filename">image.png</span><span class="informations">1154x41 7.17 KB</span><span class="expand"></span>
+</div></a></div></p>
+<aside class="quote group-plex-pass" data-post="16" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://discourse-cdn-sjc1.com/plex/user_avatar/forums.plex.tv/jamminr/40/4261_1.png" class="avatar"> JamminR:</div>
+<blockquote>
+<p>WebTools just got unpinned.<br>
+What the ****.</p>
+</blockquote>
+</aside>
+<p>Scary &amp; Sad…</p>
+<aside class="quote group-plex-pass" data-post="17" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://avatars.discourse.org/v2/letter/n/b38774/40.png" class="avatar"> NewPlaza:</div>
+<blockquote>
+<p>You will never get them to admit that, lol.</p>
+</blockquote>
+</aside>
+<p>This statement refers to the exchange of information and discussion in the forums. Things like topics discussing circumventing copy protection… - the same applies to them.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:1'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/dane22'><b itemprop='author'>dane22</b></a>
+           
+           <time datetime='2018-06-29T23:38:21Z' itemprop='datePublished'>
+             2018-06-29 23:38:21 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#19</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>I unpinned WebTools <img src="https://discourse-cdn-sjc1.com/plex/images/emoji/emoji_one/wink.png?v=5" title=":wink:" class="emoji" alt=":wink:" width="30"></p>
+<p>And due to the fact, that too many pinned posts, so consolidated them into <a href="https://forums.plex.tv/t/read-me-first-about-the-plugins-category/273971/2">READ ME FIRST: About the Plugins category</a></p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:1'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/dane22'><b itemprop='author'>dane22</b></a>
+           
+           <time datetime='2018-06-29T23:41:38Z' itemprop='datePublished'>
+             2018-06-29 23:41:38 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#20</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <aside class="quote group-plex-pass" data-post="16" data-topic="277214">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt width="20" height="20" src="https://discourse-cdn-sjc1.com/plex/user_avatar/forums.plex.tv/jamminr/40/4261_1.png" class="avatar"> JamminR:</div>
+<blockquote>
+<p>conspiracy</p>
+</blockquote>
+</aside>
+<p>Heh, but nope…</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  </div>
+   <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/JamminR'><b itemprop='author'>JamminR</b></a>
+           
+           <time datetime='2018-06-30T00:46:27Z' itemprop='datePublished'>
+             2018-06-30 00:46:27 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#21</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>So now post new FMP release thread. I don’t remember the actual first post ever mentioning any copyright or DRM infringement. It was simply a collective of code to watch video.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/JamminR'><b itemprop='author'>JamminR</b></a>
+           
+           <time datetime='2018-06-30T02:51:23Z' itemprop='datePublished'>
+             2018-06-30 02:51:23 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#22</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>I haven’t really paid attention to the plugin forums in quite some time, relying on mostly formerly Participated, and now Posted to show updates since my last visit.</p>
+<p>I’m looking now.</p>
+<p>I’m really having trouble understanding why the FMP post was removed, yet several other topics that I know quite literally have users mentioning illegal activity, at least for my country.</p>
+<p>The FMP thread, or its author, never said anything against policy that I remember.<br>
+A few users posts might have, but I know I usually discourage that.<br>
+And even if so, an entire thread shouldn’t be removed. A warning to user would usually suffice.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:1'>
+      <meta itemprop='interactionCount' content='UserComments:1'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/coder-alpha'><b itemprop='author'>coder-alpha</b></a>
+           
+           <time datetime='2018-06-30T15:49:43Z' itemprop='datePublished'>
+             2018-06-30 15:49:43 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#23</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>I think it will be best to leave this discussion and move on to some more meaningful discussions.<br>
+Like I would wish they would address bugs related to Channels and Features we are keen on seeing.</p>
+<p>My wishlist is:<br>
+BUG: Fix http-referer header for channels. This would benefit trailer agents as well as channels. More here <a href="https://forums.plex.tv/t/http-headers-for-stream/212998/24">http headers for stream</a><br>
+FEATURE REQUEST: <a href="https://forums.plex.tv/t/feature-request-enable-subtitles-for-plex-channel/189382">Feature Request: Enable subtitles for Plex Channel</a></p>
+<p><a class="mention" href="https://forums.plex.tv/u/dane22">@dane22</a> can you please link this thread in the Find my Plug-In thread for FMoviesPlus so that users don’t pull off their hair trying to find that support thread.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:3'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/planetab72'><b itemprop='author'>planetab72</b></a>
+           
+           <time datetime='2018-06-30T15:53:53Z' itemprop='datePublished'>
+             2018-06-30 15:53:53 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#24</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>Da Da… Can no longer enjoy comrades The Good Place and friends Better Call Comrade Saul… now what can freezing ass off Siberian do dunkoff?</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:0'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+  <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <div class='creator'>
+        <span>
+          <a href='https://forums.plex.tv/u/scottywh'><b itemprop='author'>scottywh</b></a>
+           
+           <time datetime='2018-06-30T18:03:59Z' itemprop='datePublished'>
+             2018-06-30 18:03:59 UTC
+           </time>
+        </span>
+        <span itemprop='position'>#25</span>
+      </div>
+      <div class='post' itemprop='articleBody'>
+        <p>This is a pretty lame move, Plex.  I suggest someone creates an FmoviesPlex subreddit and discussions related to the plugin could take place there.</p>
+      </div>
+      <meta itemprop='interactionCount' content='UserLikes:2'>
+      <meta itemprop='interactionCount' content='UserComments:0'>
+      <meta itemprop='headline' content='FMovies Post &quot;Where did they GO?&quot;'>
+      <hr>
+  </div>
+    
+  </body>
+  
+</html>
