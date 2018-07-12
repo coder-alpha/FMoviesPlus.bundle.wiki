@@ -6,9 +6,9 @@
 
     <div id="main-outlet" class="wrap">
       <h1>
-  FMovies Post &quot;Where did they GO?
+  FMovies Post: Where did they GO?
 </h1>
-<hr>
+The following is the thread which was eventually removed as well... The new Discussion Thread is located <a href='https://github.com/coder-alpha/FMoviesPlus.bundle/issues/33'>HERE</a>
   <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
       <div class='creator'>
         <span>
