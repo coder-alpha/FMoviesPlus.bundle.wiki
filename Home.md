@@ -6,7 +6,10 @@
 
 <img width='256' src="https://raw.githubusercontent.com/coder-alpha/FMoviesPlus.bundle/master/Contents/Resources/icon-fmovies.png" alt="FMoviesPlus" title="FMoviesPlus">
 <p><img src="https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?style=flat" alt=""> </p>
-<a href='https://github.com/coder-alpha/FMoviesPlus.bundle/releases'>ChangeLog</a></br>
+<ul>
+<li><a href='https://github.com/coder-alpha/FMoviesPlus.bundle/releases'>ChangeLog</a></li>
+<li><a href='https://github.com/coder-alpha/FMoviesPlus.bundle/issues/33'>Discussion Thread - The new and better one...</a></li>
+</ul>
 
 <hr/>
 
