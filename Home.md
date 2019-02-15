@@ -1,7 +1,7 @@
 <h1><a rel="nofollow" href="https://github.com/coder-alpha/FMoviesPlus.bundle" target='_blank'>FMoviesPlus.bundle</a></h1>  
 <font size=4>FMoviesPlus.bundle - High Quality HD Movies & TV-Series</font>
 <p>&nbsp;</p>
-<strong>NOTE</strong>: The author of this plugin has no affiliation with FMovies and associated sites nor the owners of the content that they host.
+<strong>NOTE</strong>: The author of this plugin has no affiliation with FMovies and associated sites nor the owners of the content that they host!
 <hr>
 
 <img width='256' src="https://raw.githubusercontent.com/coder-alpha/FMoviesPlus.bundle/master/Contents/Resources/icon-fmovies.png" alt="FMoviesPlus" title="FMoviesPlus">
