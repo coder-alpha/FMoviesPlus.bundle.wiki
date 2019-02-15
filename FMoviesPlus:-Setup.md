@@ -14,12 +14,12 @@ Manually download and install using latest download zip from FMP github
 
 ![](https://i.imgur.com/aroOZbr.png)
  
-Copy phantomjs.exe to c:\PhantomJS folder that you make on your C drive:
+Copy `phantomjs.exe` to `c:\PhantomJS` folder that you make on your C drive:
 
 ![](https://i.imgur.com/aHO5TvH.png)
 ![](https://i.imgur.com/GXMXdfE.png)
  
-The phantomjs.exe is downloaded via Mega that is link on the 1st page of this forum.
+The `phantomjs.exe` is downloaded via Mega that is linked on the Wiki page or can be downloaded from the PhantomJS website http://phantomjs.org/download.html. Only version 2.1.1 is recommended and tested.
 
 ***
 
@@ -44,7 +44,7 @@ Ensure "Use LinkChecker for Videos" is CHECKED (will slow down entering a video 
  
 Ensure "Use OpenLoad" is CHECKED
 Ensure "Use PhantomJS" is CHECKED
-Ensure "Absolute path to PhantomJS folder (folder containing the binary file)" has C:\PhantomJS
+Ensure "Absolute path to PhantomJS folder (folder containing the binary file)" has `C:\PhantomJS`
 
 ![](https://i.imgur.com/X8LvA0g.png)
 
@@ -68,10 +68,11 @@ Not this
 
 ![](https://i.imgur.com/qwRqa6I.png)
 
-To test PhamtomJS: (Again thanks to JamminR
+To test PhamtomJS: (Again thanks to JamminR)
 For anyone with a mid-novice amount of PC tech skill - I present PhantomJS test
 (somewhat) quick way to test communication of your phantomjs to verify it's working on your operating system (ie, verify firewalls/anti-virus apps aren't stopping it) - let's take Plex and FMP out of the loop.
 (I'm sorry, please don't ask how to do any of the following terminal commands below - if you aren't experienced enough with the below, Google should be able to help you - this research alone took me 30-45 minutes of testing - and that's free support (and no, I don't have paypal).
+
 (*** tested on Windows 10 v1709 only - your OS mileage may vary)
 1) Create new text file (example = PJS_test.txt) in the same folder location you store phantomjs executable (previous forum examples for Windows users were C:\phantomjs )
 2) Open the file - Copy/paste the below code into that test file -
@@ -91,11 +92,17 @@ page.open('https://google.com', function(status) {
 4) Open a command prompt or terminal.
 5) Change directory (cd) to where you stored the above file and have phantomjs.exe (or your os binary equivalent)
 6) From the command line, try phantomjs.exe PJS_test.txt
-Example
-`c:\phantomjs\phantomjs.exe PJS_test.txt`
-`The above should result in`
-`Status: success`
-AND.. AND...!!!! Magic - if the user you're running this as has write permissions to the folder, you should now also have a google.png image screenshot of the Google search page you can open using your default image viewer.
+Example:
+
+```
+c:\phantomjs\phantomjs.exe PJS_test.txt
+```
+The above should result in
+```
+Status: success
+```
+
+AND.. AND...!!!! Magic - if the user you're running this as has write permissions to the folder, you should now also have a `google.png` image screenshot of the Google search page you can open using your default image viewer.
  
 
 
