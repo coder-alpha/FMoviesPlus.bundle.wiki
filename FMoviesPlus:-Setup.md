@@ -2,15 +2,14 @@
 
 ***
 
-
-For Windows:
-Shut down PMS.
-Use task manager to ensure `phantomjs.exe` isn't running in background, if any are, end task.
+For Windows:  
+Shut down PMS.  
+Use task manager to ensure `phantomjs.exe` isn't running in background, if any are, end task.  
 Delete your `c:\users_\appdata...\plug-ins\FMoviesPlus.bundle` folder.
 
 ![](https://i.imgur.com/sslcYFx.png)
  
-Manually download and install using latest download zip from FMP github
+Manually download and install using latest [release zip from FMP github](https://github.com/coder-alpha/FMoviesPlus.bundle/releases)  
 
 ![](https://i.imgur.com/aroOZbr.png)
  
@@ -19,7 +18,7 @@ Copy `phantomjs.exe` to `c:\PhantomJS` folder that you make on your C drive:
 ![](https://i.imgur.com/aHO5TvH.png)
 ![](https://i.imgur.com/GXMXdfE.png)
  
-The `phantomjs.exe` is downloaded via Mega that is linked on the Wiki page or can be downloaded from the PhantomJS website http://phantomjs.org/download.html. Only version 2.1.1 is recommended and tested.
+The `phantomjs.exe` is downloaded via Mega that is linked on the Wiki page or can be downloaded from the PhantomJS website http://phantomjs.org/download.html. Only version 2.1.1 is recommended and tested.  
 
 ***
 
@@ -29,38 +28,38 @@ In Plex Web, Go to Channels.
 
 ![](https://i.imgur.com/kRfjOoE.png)
  
-Ensure the base url is bmovies.pro (watch thread for this - it can change - correct as of 1/22/18)
+Ensure the base url is fmovies.taxi (watch here and Wiki for this - it can change - correct as of Feb 15, 2019)  
 
 ![](https://i.imgur.com/Vf35G9o.png)
  
-Ensure "No Extra Info. for Nav. Pages (Speeds Up Navigation)" is CHECKED (Personal recommendation)
-Use Alternate SSL/TLS should be unchecked in Windows
+Ensure "No Extra Info. for Nav. Pages (Speeds Up Navigation)" is CHECKED (Personal recommendation)  
+Use Alternate SSL/TLS should be unchecked in Windows  
 
 ![](https://i.imgur.com/duBeDm7.png)
 
-Ensure "Use LinkChecker for Videos" is CHECKED (will slow down entering a video menu by 3-5 seconds average, BUT, you'll know almost immediately for Openload if the video won't be able to play due to file being GONE)
+Ensure "Use LinkChecker for Videos" is CHECKED (will slow down entering a video menu by 3-5 seconds average, BUT, you'll know almost immediately for Openload if the video won't be able to play due to file being GONE)   
 
 ![](https://i.imgur.com/TWFlKne.png)
  
-Ensure "Use OpenLoad" is CHECKED
-Ensure "Use PhantomJS" is CHECKED
-Ensure "Absolute path to PhantomJS folder (folder containing the binary file)" has `C:\PhantomJS`
+Ensure "Use OpenLoad" is CHECKED  
+Ensure "Use PhantomJS" is CHECKED  
+Ensure "Absolute path to PhantomJS folder (folder containing the binary file)" has `C:\PhantomJS`  
 
 ![](https://i.imgur.com/X8LvA0g.png)
 
-Click Save.
-NOW, because we changed settings possibly while FMP was still initializing, SHUT DOWN PMS.
-Use task manager to ensure phantomjs.exe isn't running in background, if any are, end task.
-Currently, latest Fmoviesplus bundled stops PhantomJS
-Start PMS.
-Wait ~5 minutes before entering Channels/FMP.
-Try again on each client, ensuring each client that you go into Options - device settings - ensure enable phantomjs is checked.
+Click Save.  
+NOW, because we changed settings possibly while FMP was still initializing, SHUT DOWN PMS.  
+Use task manager to ensure phantomjs.exe isn't running in background, if any are, end task.  
+Currently, latest Fmoviesplus bundled stops PhantomJS  
+Start PMS.  
+Wait ~5 minutes before entering Channels/FMP.  
+Try again on each client, ensuring each client that you go into Options - device settings - ensure enable phantomjs is checked.  
 
 ![](https://i.imgur.com/9Wt5Mwp.png)
  
-The above process  has worked for several Windows users with consistent results
-If you still get initializing after 5 minutes, it's possible you have a firewall or software preventing access by phantomjs to the internet, and it's getting hung.
-If all is working, you should see this as an example
+The above process has worked for several Windows users with consistent results.  
+If you still get initializing after 5 minutes, it's possible you have a firewall or software preventing access by phantomjs to the internet, and it's getting hung.  
+If all is working, you should see this as an example  
 
 ![](https://i.imgur.com/ED3bSG1.png)
 
@@ -68,14 +67,14 @@ Not this
 
 ![](https://i.imgur.com/qwRqa6I.png)
 
-To test PhamtomJS: (Again thanks to JamminR)
-For anyone with a mid-novice amount of PC tech skill - I present PhantomJS test
-(somewhat) quick way to test communication of your phantomjs to verify it's working on your operating system (ie, verify firewalls/anti-virus apps aren't stopping it) - let's take Plex and FMP out of the loop.
-(I'm sorry, please don't ask how to do any of the following terminal commands below - if you aren't experienced enough with the below, Google should be able to help you - this research alone took me 30-45 minutes of testing - and that's free support (and no, I don't have paypal).
+To test PhamtomJS: (Again thanks to JamminR)  
+For anyone with a mid-novice amount of PC tech skill - I present PhantomJS test  
+A (somewhat) quick way to test communication of your phantomjs to verify it's working on your operating system (ie, verify firewalls/anti-virus apps aren't stopping it) - let's take Plex and FMP out of the loop.  
+(I'm sorry, please don't ask how to do any of the following terminal commands below - if you aren't experienced enough with the below, Google should be able to help you - this research alone took JamminR 30-45 minutes of testing - and that's free support (and no, JamminR doesn't have paypal).  
 
 (*** tested on Windows 10 v1709 only - your OS mileage may vary)
-1) Create new text file (example = PJS_test.txt) in the same folder location you store phantomjs executable (previous forum examples for Windows users were C:\phantomjs )
-2) Open the file - Copy/paste the below code into that test file -
+1) Create new text file (example = PJS_test.txt) in the same folder location you store phantomjs executable (previous forum examples for Windows users were C:\phantomjs )  
+2) Open the file - Copy/paste the below code into that test file -  
 
 ```javascript
 var page = require('webpage').create();
@@ -88,20 +87,18 @@ page.open('https://google.com', function(status) {
 });
 ```
 
-3) Save that file. (You can close notepad now)
-4) Open a command prompt or terminal.
-5) Change directory (cd) to where you stored the above file and have phantomjs.exe (or your os binary equivalent)
-6) From the command line, try phantomjs.exe PJS_test.txt
-Example:
-
+3) Save that file. (You can close notepad now)  
+4) Open a command prompt or terminal.  
+5) Change directory (cd) to where you stored the above file and have phantomjs.exe (or your os binary equivalent)  
+6) From the command line, try phantomjs.exe PJS_test.txt  
+Example:  
 ```
 c:\phantomjs\phantomjs.exe PJS_test.txt
 ```
-The above should result in
+The above should result in  
 ```
 Status: success
 ```
-
 AND.. AND...!!!! Magic - if the user you're running this as has write permissions to the folder, you should now also have a `google.png` image screenshot of the Google search page you can open using your default image viewer.
  
 
