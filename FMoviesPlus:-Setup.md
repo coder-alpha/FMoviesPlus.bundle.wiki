@@ -1,7 +1,5 @@
 ### Thanks to @Oldpapa and @JamminR for the process below:
-
 ***
-
 For Windows:  
 Shut down PMS.  
 Use task manager to ensure `phantomjs.exe` isn't running in background, if any are, end task.  
@@ -18,13 +16,12 @@ Copy `phantomjs.exe` to `c:\PhantomJS` folder that you make on your C drive:
 ![](https://i.imgur.com/aHO5TvH.png)
 ![](https://i.imgur.com/GXMXdfE.png)
  
-The `phantomjs.exe` is downloaded via Mega that is linked on the Wiki page or can be downloaded from the PhantomJS website http://phantomjs.org/download.html. Only version 2.1.1 is recommended and tested.  
-
+The `phantomjs.exe` is downloaded via Mega that is linked on the Wiki page or can be downloaded from the PhantomJS website http://phantomjs.org/download.html.  
+Only version 2.1.1 is recommended and tested.  
 ***
-
-Start PMS.
-In Plex Web, Go to Channels.
-(do NOT go INTO FMP yet) Click the Gear for settings of the channel of FMP
+Start PMS.  
+In Plex Web, Go to Channels. (do NOT go INTO FMP yet)  
+Hover over FMP and click the Gear for settings of the channel of FMP  
 
 ![](https://i.imgur.com/kRfjOoE.png)
  
