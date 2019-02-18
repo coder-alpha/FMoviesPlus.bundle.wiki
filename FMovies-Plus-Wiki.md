@@ -1,14 +1,14 @@
-# [FMoviesPlus.bundle](https://github.com/coder-alpha/FMoviesPlus.bundle)
+### Wiki for the FMoviesPlus.bundle  
 
-FMoviesPlus.bundle - Access to High Quality HD Movies & TV-Series
-  
-**NOTE**: The author of this plugin has no affiliation with FMovies and
-associated sites nor the owners of the content that they
-host\!
------
-![FMoviesPlus](https://raw.githubusercontent.com/coder-alpha/FMoviesPlus.bundle/master/Contents/Resources/icon-fmovies.png "FMoviesPlus")
-![](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?style=flat)
+A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentaries, and Anime.
+[FMoviesPlus.bundle](https://github.com/coder-alpha/FMoviesPlus.bundle)  
 
+**NOTE:** The author of this plugin has no affiliation with FMovies, associated sites nor the owners of the content that they host.  
+
+
+***
+
+  - [![Latest Version](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?label=Download+Latest&style=flat)](https://github.com/coder-alpha/FMoviesPlus.bundle/releases/latest)
   - [ChangeLog](https://github.com/coder-alpha/FMoviesPlus.bundle/releases)
   - [Discussion Thread - The new and better
     one...](https://github.com/coder-alpha/FMoviesPlus.bundle/issues/33)
