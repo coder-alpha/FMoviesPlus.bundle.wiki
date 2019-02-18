@@ -8,7 +8,7 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
 
 ***
 
-  - [![Latest Version](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?label=Download+Latest+Zip&style=flat)](https://api.github.com/repos/boxbilling/boxbilling/zipball)
+  - [![Latest Version](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?label=Download+Latest+Zip&style=flat)](https://api.github.com/repos/coder-alpha/FmoviesPlus.bundle/zipball)
   - [ChangeLog](https://github.com/coder-alpha/FMoviesPlus.bundle/releases)
   - [Discussion Thread - The new and better
     one...](https://github.com/coder-alpha/FMoviesPlus.bundle/issues/33)
