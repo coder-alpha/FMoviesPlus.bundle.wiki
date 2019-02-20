@@ -1,56 +1,79 @@
-### Thanks to @Oldpapa and @JamminR for the process below:
-***
-For Windows:  
-Shut down PMS.  
-Use task manager to ensure `phantomjs.exe` isn't running in background, if any are, end task.  
-Delete your `c:\users_\appdata...\plug-ins\FMoviesPlus.bundle` folder.
+### How to install FMP for Plex  
+Plex KB articles to reference for assistance -  
+[How do I find the Plug-Ins folder?](https://support.plex.tv/articles/201106098-how-do-i-find-the-plug-ins-folder/)  
+[How do I manually install a plugin?](https://support.plex.tv/articles/201187656-how-do-i-manually-install-a-plugin/)
+
+Installation Overview:
+===========  
+- Download the [latest version](https://api.github.com/repos/coder-alpha/FmoviesPlus.bundle/zipball) of the plugin.
+- Unzip and rename folder to "FMoviesPlus.bundle"
+- Delete any previous versions of this bundle from your PMS plugins folder
+- Copy FMoviesPlus.bundle into the PMS plugins directory under your user account:
+	- Windows 7, 10, or Server 2008:
+		- C:\Users[Your Username]\AppData\Local\Plex Media Server\Plug-ins
+	- Mac/Linux:
+        - ~/Library/Application Support/Plex Media Server/Plug-ins
+- Install Recommended Binaries (PhantomJS is minimal recommendation)
+- Restart PMS
+
+Thanks to @Oldpapa and @JamminR for the process below:  
+
+Windows Installation (including PhantomJS)
+===  
+- Shut down PMS.  
+- Use task manager to ensure `phantomjs.exe` isn't running in background, if any are, end task.  
+- Delete your `c:\users_\appdata...\plug-ins\FMoviesPlus.bundle` folder.
 
 ![](https://i.imgur.com/sslcYFx.png)
  
-Manually download and install using latest [release zip from FMP github](https://github.com/coder-alpha/FMoviesPlus.bundle/releases)  
+- Manually download and install using latest [release zip from FMP github](https://api.github.com/repos/coder-alpha/FmoviesPlus.bundle/zipball)  
 
 ![](https://i.imgur.com/aroOZbr.png)
  
-Copy `phantomjs.exe` to `c:\PhantomJS` folder that you make on your C drive:
+- Copy `phantomjs.exe` to `c:\PhantomJS` folder that you make on your C drive:
 
 ![](https://i.imgur.com/aHO5TvH.png)
 ![](https://i.imgur.com/GXMXdfE.png)
  
-The `phantomjs.exe` is downloaded via Mega that is linked on the Wiki page or can be downloaded from the PhantomJS website http://phantomjs.org/download.html.  
+The `phantomjs.exe` is downloaded via Mega that is linked from the FMP Wiki pages or can be downloaded from the PhantomJS website http://phantomjs.org/download.html.  
 Only version 2.1.1 is recommended and tested.  
-***
-Start PMS.  
-In Plex Web, Go to Channels. (do NOT go INTO FMP yet)  
-Hover over FMP and click the Gear for settings of the channel of FMP  
+
+Configuration  
+===  
+Though the below is based on Windows, much of it applies to FMP overall. PhantomJS paths and permissions should be adjusted to fit your O.S. 
+
+- Start PMS.  
+- In Plex Web, Go to Channels. (do NOT go INTO FMP yet)  
+- Hover over FMP and click the Gear for settings of the channel of FMP  
 
 ![](https://i.imgur.com/kRfjOoE.png)
  
-Ensure the base url is fmovies.taxi (watch here and Wiki for this - it can change - correct as of Feb 15, 2019)  
+- Ensure the base url is **fmovies.taxi** (watch here and Wiki for this - it can change - correct as of Feb 15, 2019)  
 
 ![](https://i.imgur.com/Vf35G9o.png)
  
-Ensure "No Extra Info. for Nav. Pages (Speeds Up Navigation)" is CHECKED (Personal recommendation)  
+- Ensure "No Extra Info. for Nav. Pages (Speeds Up Navigation)" is CHECKED (Personal recommendation)  
 Use Alternate SSL/TLS should be unchecked in Windows  
 
 ![](https://i.imgur.com/duBeDm7.png)
 
-Ensure "Use LinkChecker for Videos" is CHECKED (will slow down entering a video menu by 3-5 seconds average, BUT, you'll know almost immediately for Openload if the video won't be able to play due to file being GONE)   
+- Ensure "Use LinkChecker for Videos" is CHECKED (will slow down entering a video menu by 3-5 seconds average, BUT, you'll know almost immediately for Openload if the video won't be able to play due to file being GONE)   
 
 ![](https://i.imgur.com/TWFlKne.png)
  
-Ensure "Use OpenLoad" is CHECKED  
-Ensure "Use PhantomJS" is CHECKED  
-Ensure "Absolute path to PhantomJS folder (folder containing the binary file)" has `C:\PhantomJS`  
+- Ensure "Use OpenLoad" is CHECKED  
+- Ensure "Use PhantomJS" is CHECKED  
+- Ensure "Absolute path to PhantomJS folder (folder containing the binary file)" has `C:\PhantomJS` 
 
 ![](https://i.imgur.com/X8LvA0g.png)
 
-Click Save.  
+- Click Save.  
 NOW, because we changed settings possibly while FMP was still initializing, SHUT DOWN PMS.  
-Use task manager to ensure phantomjs.exe isn't running in background, if any are, end task.  
+- Use task manager to ensure phantomjs.exe isn't running in background, if any are, end task.  
 Currently, latest Fmoviesplus bundled stops PhantomJS  
-Start PMS.  
-Wait ~5 minutes before entering Channels/FMP.  
-Try again on each client, ensuring each client that you go into Options - device settings - ensure enable phantomjs is checked.  
+- Start PMS.  
+- Wait ~5 minutes before entering Channels/FMP.  
+- Try again on each client, ensuring each client that you go into Options - device settings - ensure enable phantomjs is checked.  
 
 ![](https://i.imgur.com/9Wt5Mwp.png)
  
