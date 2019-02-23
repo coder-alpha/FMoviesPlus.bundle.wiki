@@ -12,6 +12,7 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
   - [ChangeLog](https://github.com/coder-alpha/FMoviesPlus.bundle/releases)
   - [Discussion Thread - The new and better
     one...](https://github.com/coder-alpha/FMoviesPlus.bundle/issues/33)
+  - [Troubleshooting & Known Issues](https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/Known-Issues-and-Troubleshooting)
 
 -----
 
