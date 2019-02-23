@@ -59,38 +59,6 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
 
 -----
 
-**Known issues**:  
-  - If your PMS has issues with SSL - enable the 'Use Alternate SSL/TLS'
-    option under channel prefs.
-  - Link Checker does not report correctly on non Windows OS - [Fix for
-    Ubuntu/Mac
-    here](https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/Misc-Info#ssl)
-  - If the site is running slow, the Channel will crash when making lot
-    of HTTP page requests - enable 'No Extra Info. for Nav. Pages
-    (Speeds Up Navigation)' option under channel prefs.
-  - If the movie page returns with only the trailer or bookmark options
-    - please visit website to confirm and then report here
-  - Links on Google 2 Server may not work on certain clients due to a
-    cookie issue with Plex client - [mentioned
-    here](https://forums.plex.tv/discussion/comment/1296308/#Comment_1296308).
-    Not yet confirmed, try it with your client. Edit: This should not be
-    an issue since the mentioned issue affects files hosted on Google
-    drive and is not related to the types of Google server used here.
-  - Read the Troubleshooting steps and Work In Progress list below with
-    other issues and for fixes to expect in the next version.
-
-[![GitHub
-issues](https://img.shields.io/github/issues/coder-alpha/FMoviesPlus.bundle.svg?style=flat)](https://github.com/coder-alpha/FMoviesPlus.bundle/issues)<span id="logs"></span>
-When reporting issues please include the channel log file
-<span class="underline">com.plexapp.plugins.fmoviesplus.log</span>
-\[including numbered ones 1 through 5\]
-(<https://support.plex.tv/hc/en-us/articles/201106148-Channel-Log-Files>)
-or use WebTools \> Logviewer/Downloader. Please make sure to 'Enable
-Debug' option under the Setting/Prefs and replicate your issues before
-providing logs.
-
------
-
 **Future development**:
 
 <span class="underline">Work In Progress</span>:
@@ -180,8 +148,7 @@ playback. Currently, OpenLoad is the only host utilizing this.
 
 -----
 
-<span></span><span id="methods"></span> New automation routine for
-reqkey cookie. Details on how to set them up are discussed below. You
+New automation routine for reqkey cookie. Details on how to set them up are discussed below. You
 only need 1 of them. Thanks to @Twoure for both the methods. \#\#\`Note:
 Important Please read\` As of v. 0.50 (Nov-2017) the site seems to not
 use the cookie token anymore, though it still has it in its code. I'm
@@ -252,93 +219,6 @@ Downloading\] 5. Direct (supports IMDb) \[Streaming, Downloading\] 6.
 [YouTube](https://www.youtube.com) \[Streaming\] 8. via Generic
 Playback: MyCloud \[Streaming\] 9. Many more via the Plex Services
 \[Streaming\]
-
------
-
-<span></span><span id="trouble"></span> \#\# \`Troubleshooting:
-General\` Restarting PMS can work wonders too in fixing issues and shoo
-away the ghosts of Plex :) Some simple troubleshooting steps that might
-be useful. Under Options \> Clear Cache (can solve issues if a bad or
-old copy of a webpage is in memory) Under Options \> Reset Cookies (can
-solve bad/old cookie values that might be in memory) If using a browser
-Clear browser cache or you can use the Inspect tool (Chrome) and Disable
-cache which works great after performing the first 2 options. Restarting
-PMS can solve issues with variables in memory, including cache and
-cookies.
-This is only recommended if the plugin never worked (could be due to a
-faulty install) and if the above does not solve then the following steps
-are to perform a fresh install. Save your Bookmarks via Options \> Tools
-before doing so. You will lose your Recent Watchlist. Via WebTool \>
-Unistall & Install If you dont have WebTools. Use Factory Reset under
-Options which will clear all stored variables (including Bookmarks,
-Recent, and other/all settings). Delete the FMoviesPlus.bundle from your
-Plex plugins folder. Download a new copy and install. \#\#
-\`Troubleshooting: Errors\` \`Video Unavailable. Error: Video Token
-Algo\` or \`Video Unavailable. Error: Unknown error\` - When the site's
-algorithm to serve the video link changes. =\> Make sure you're on the
-latest version
-![](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?style=flat).
-If you still see the error try a 'Reset Cookie' & 'Clear Cache' to
-download new token/code and clear older retrieved links. If issue
-persists please report on <span class="underline">this</span> thread.
-\`Video Unavailable. Error: Token\` - When the session/cloudflare cookie
-is expired or has issues. =\> Set Base Site URL under the channel
-settings/prefs to fmovies.is. If that does not resolve. Make sure you're
-on the latest version
-![](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?style=flat).
-If you still see the error try a 'Reset Cookie' & 'Clear Cache' to
-download new token/code and clear older retrieved links. If issue
-persists please report on <span class="underline">this</span> thread.
-\`Error: The page was not received.\` - The site might be slow to
-respond. =\> Give it a few seconds and try again. If that does not
-resolve. Make sure you're on the latest version
-![](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?style=flat).
-If you still see the error try a 'Reset Cookie' & 'Clear Cache' to
-download new token/code and clear older retrieved links. If issue
-persists please report on <span class="underline">this</span> thread.
-\`Channel not responding\` - This error can occur when using the
-Plex-Web client for a variety of reasons. The timeout for Plex-web
-client is set by Plex for 20 seconds which is not enough to make certain
-requests to websites which might need consecutive requests to retrieve a
-page/video. If the process is not completed within its timeout then you
-might see this error. This error can also occur when the site has
-changed its formatting of the webpage served and the channel plugin code
-cannot cope up with the changes. This error can also happen due to
-Plex-web caching an incorrect previous response in the browser cache.
-=\> Give it a few seconds and try again. -- If that does not resolve.
-Make sure you're on the latest version
-![](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?style=flat).
-
-\`Error: The page was not received.\` - The site might be slow to
-respond. =\> Give it a few seconds and try again. If that does not
-resolve. Make sure you're on the latest version
-![](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?style=flat).
-If you still see the error try a 'Reset Cookie' & 'Clear Cache' to
-download new token/code and clear older retrieved links. If issue
-persists please report on <span class="underline">this</span> thread.
-\`Channel not responding\` - This error can occur when using the
-Plex-Web client for a variety of reasons. The timeout for Plex-web
-client is set by Plex for 20 seconds which is not enough to make certain
-requests to websites which might need consecutive requests to retrieve a
-page/video. If the process is not completed within its timeout then you
-might see this error. This error can also occur when the site has
-changed its formatting of the webpage served and the channel plugin code
-cannot cope up with the changes. This error can also happen due to
-Plex-web caching an incorrect previous response in the browser cache.
-=\> Give it a few seconds and try again. -- If that does not resolve.
-Make sure you're on the latest version
-![](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?style=flat).
-If you still see the error try a 'Reset Cookie' & 'Clear Cache' to
-download new token/code and clear older retrieved links. Clear your
-browser cache and try again.  
-\-- Additionally, you can enable/disable some options under the Channel
-Prefs/Settings which will reduce unwanted requests being made. Those are
-\`No Extra Info. for Nav. Pages (Speeds Up Navigation)\` - enable it &
-\`Use LinkChecker for Videos\` - disable it.  
-\-- If nothing works then try to visit the site/webpage and confirm it
-is not being blocked and try the alternate Base Url's under the channel
-settings/prefs. If issue persists please report on
-<span class="underline">this</span> thread.
 
 -----
 
