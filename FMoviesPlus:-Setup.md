@@ -18,7 +18,20 @@ Installation Overview:
     [Plug-ins](https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-)
     directory *(`user:group` may differ by platform)
 - Install Recommended Binaries (PhantomJS is minimal recommendation)
+  - Binary files installation for OpenLoad and Mega support  
+Binary files can be download from [here with instructions on installation.](https://mega.nz/#F!0vpCyR6D!k22xi7k0hQCm1-LGWOHuGg).  
+**Note**: Since these binaries are not distributed with the Channel code, anytime you update the Channel version using WebTools/UAS or manually the binary files may need to be installed again as well. Once installed then follow the instructions below to set their options:   
+    - Enable Use OpenLoad and PhantomJS under the Channel Settings. 
+    - Using the client you are using for playback navigate to FMoviesPlus \> Options \> Device Options and enable
+Use PhantomJS. You need to do this for each playback client. 
+<span class="underline">Cryptodome</span> -- Ensure you have restarted
+the Channel and the host Mega is enabled, shows working and has no
+errors in its display. Some AntiVirus such as Norton seem to flag this
+library.
+
 - Restart PMS
+
+**Note**: This channel plugin has a number of its own plugins and libraries which can take from a few seconds to a couple of minutes to Initialize after Installation or whenever PMS is restarted. 
 
 Thanks to @Oldpapa and @JamminR for the process below:  
 
