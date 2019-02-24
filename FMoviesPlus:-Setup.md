@@ -10,9 +10,13 @@ Installation Overview:
 - Delete any previous versions of this bundle from your PMS plugins folder
 - Copy FMoviesPlus.bundle into the PMS plugins directory under your user account:
 	- Windows 7, 10, or Server 2008:
-		- C:\Users[Your Username]\AppData\Local\Plex Media Server\Plug-ins
-	- Mac/Linux:
-        - ~/Library/Application Support/Plex Media Server/Plug-ins
+	  - C:\Users[Your Username]\AppData\Local\Plex Media Server\Plug-ins
+	- Mac:
+	  - ~/Library/Application Support/Plex Media Server/Plug-ins
+	- Linux:
+	  - Linux based platforms need to `chown plex:plex -R FMoviesPlus.bundle` after moving it into the
+    [Plug-ins](https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-)
+    directory *(`user:group` may differ by platform)
 - Install Recommended Binaries (PhantomJS is minimal recommendation)
 - Restart PMS
 
