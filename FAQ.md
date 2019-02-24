@@ -17,4 +17,18 @@ Q2...
 **Q: Why would I need it for FMoviesPlus?**  
 **A:** Though PhantomJS is not a _required_ binary for FMoviesPlus (FMP), it greatly enhances the power of FMP. PhantomJS allows FMP to work-around some limitations that are purposely put in place by the streaming sites FMP attempts to index from.  
   
-...More coming
+...More coming  
+
+(Ripped from main Wiki homepage - below will be cleaned/formatted for Github markup at a later time)
+\#\#\`What are these binary files ?\` -
+[Cryptodome](https://github.com/Legrandin/pycryptodome) : \_PyCryptodome
+is a self-contained Python package of low-level cryptographic
+primitives\_ -- A cryto library required for Host Mega to function. Mega
+only allows downloading files, not streaming. Currently, G2G and ALL-UC
+are the only providers that provide links for Mega. -
+[PhantomJS](http://phantomjs.org/): \_PhantomJS is a headless WebKit
+scriptable with a JavaScript API\_ -- A headless browser that allows
+opening webpages and extracting the final video url required for
+playback. Currently, OpenLoad is the only host utilizing this.
+
+
