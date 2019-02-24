@@ -17,10 +17,8 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
 -----
 **FmoviesPlus Features**:
 
-  - Multiple and Fast sources with some that multiple-resolution (UHD/HD/SD/3D) content
-  - External Listing now supports providers including G2G, Primewire,
-    YesMovies and many more...
-  - Clean, Simple UI
+  - Multiple host sources with multiple-resolution (UHD/HD/SD/3D), multiple genre (Documentary, Anime, Movies and Shows) content!
+  - Clean UI
   - Ability to enable DumbKeyboard for individual Search impaired clients
   - An Advance Sort-Search Filter Implementation (try it to know)
   - Displays detailed movie & episode info where available
@@ -29,7 +27,7 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
   - Fix for temporary SSL issue with certain operating system Plex Media servers.
   - Search & Search Queue
   - Bookmarking
-  - Downloading, and add it to your library with correct name structure for Plex to catalog
+  - Downloading (and adds it to your library with correct name structure for Plex to catalog!)
 
 ## Compatibility  
 **Plex Media Server:**
