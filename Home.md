@@ -5,9 +5,9 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
 
 **NOTE:** The author of this plugin has no affiliation with FMovies, associated sites nor the owners of the content that they host.  
 
-
 ***
 
+  - [Frequently Asked Questions](https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/FAQ)  
   - [![Latest Version](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?label=Download+Latest+Zip&style=flat)](https://api.github.com/repos/coder-alpha/FmoviesPlus.bundle/zipball)
   - [ChangeLog](https://github.com/coder-alpha/FMoviesPlus.bundle/releases)
   - [Discussion Thread - The new and better
@@ -51,11 +51,6 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
   - Chromecast
   - PlexConnect/ATV3 - [Tested and setup instructions
     here](https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/Misc-Info#plexconnect)
-
------
-
-Recommended: Installing [UnSupported Services by Twoure](https://github.com/Twoure/UnSupportedServices.bundle)
-will allow playback via many other [supported hosts](https://github.com/Twoure/UnSupportedServices.bundle/wiki/Host-list).
 
 -----
 
