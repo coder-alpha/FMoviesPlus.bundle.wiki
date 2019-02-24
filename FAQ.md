@@ -1,6 +1,13 @@
-# PhantomJS FAQ
+# Frequently Asked Questions
+***  
 
-***
+(wiki dev note- once we have some Qs here, we're going to make a index of Qs that will link to full QA farther down page)
+### General
+
+Q1...  
+Q2...  
+
+### PhantomJS
 **Q: What is it?**  
 **A:** PhantomJS is an open source headless (non-GUI) scriptable web browser.
 
