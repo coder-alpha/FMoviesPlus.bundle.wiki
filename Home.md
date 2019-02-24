@@ -15,30 +15,28 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
   - [Troubleshooting & Known Issues](https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/Known-Issues-and-Troubleshooting)
 
 -----
+**FmoviesPlus Features**:
 
-**Features**:
-
-  - Fast Google and Openload sources with HD 1080p content
+  - Multiple and Fast sources with some that multiple-resolution (UHD/HD/SD/3D) content
   - External Listing now supports providers including G2G, Primewire,
-    YesMovies and more...
-  - Clean, Simple UI and includes DumbKeyboard for Search impaired
-    clients
-  - Ability to enable DumbKeyboard for individual client
+    YesMovies and many more...
+  - Clean, Simple UI
+  - Ability to enable DumbKeyboard for individual Search impaired clients
   - An Advance Sort-Search Filter Implementation (try it to know)
-  - Displaying detailed movie & episode info where available
-  - Cache implementation, randomize user-agent to avoid bot response
-    from server
-  - Fix for temporary SSL issue with certain PMS
+  - Displays detailed movie & episode info where available
+  - Cache implementation, randomize user-agent to avoid scrape detection
+    from anti-bot web servers
+  - Fix for temporary SSL issue with certain operating system Plex Media servers.
   - Search & Search Queue
   - Bookmarking
+  - Downloading, and add it to your library with correct name structure for Plex to catalog
 
-**Plex Media Server (Server version is 1.3.3.3148):**
+## Compatibility  
+**Plex Media Server:**
 
   - Windows
-  - Linux (Due to PMS issue - requires SSL option enabled under Channel
-    Prefs. Also read Work In Progress below for a fix.)
-  - Mac (Due to PMS issue - requires SSL option enabled under Channel
-    Prefs. Also read Work In Progress below for a fix.)
+  - Linux (Due to PMS issue, may requires SSL option enabled under Channel Prefs.) 
+  - Mac (Due to PMS issue, may requires SSL option enabled under Channel Prefs.)
   - QNAP (Most NAS are Linux based) Additional info
     [here](https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/Misc-Info#qnap).
 
@@ -47,189 +45,50 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
   - Plex Home Theater
   - Plex/Web
   - Samsung Plex App
-  - [Roku 2XS,
-    Roku3](https://forums.plex.tv/discussion/comment/1533452/#Comment_1533452),
-    [Roku 2
-    XD](https://forums.plex.tv/discussion/comment/1535495/#Comment_1535495)
-  - Android M (Samsung Galaxy S6)
-  - iOS (Apple iPhone6)
-  - Chromecast - [reported
-    here](http://forums.plex.tv/discussion/comment/1356843/#Comment_1356843)
+  - Roku (As of December 2018, only "[Plex Retro](https://forums.plex.tv/t/update-on-the-new-roku-app/350644)", and "[RarFlix](https://github.com/ljunkie/rarflix/blob/master/README.md)" have ability to use Plug-ins)
+  - Android Mobile
+  - iOS
+  - Chromecast
   - PlexConnect/ATV3 - [Tested and setup instructions
     here](https://github.com/coder-alpha/FMoviesPlus.bundle/wiki/Misc-Info#plexconnect)
 
 -----
 
-**Future development**:
-
-<span class="underline">Work In Progress</span>:
-
-  - Implement a Download Extras with correct name structure for Plex to
-    catalog
-  - Implement a Download ALL option for Seasons, Extras
-
-<span class="underline">Under consideration (feedback required)</span>:
-
-  - Implement TV-Series shows as SeasonObjects for continuous playback
-    option - not sure if this works in the Channel api but thats the
-    intention. This has been implemented for 'External Listing'.
-  - Feel free to post your suggestions or feature requests.
-
-<span class="underline">Implemented</span>:
-
-  - Movie summary on thumbnail navigation pages will be available soon.
-    - Implemented with v 0.04 ✓
-  - Token issue - Fixed with v 0.05 ✓
-  - Season with more than 30 episodes only shows first 30 episodes. -
-    Implemented with v 0.06 ✓
-  - Implement SSL web-proxy for compatibility with older PMS -
-    Implemented with v 0.08 ✓
-  - Implement a Download video option and add it to your library with
-    correct name structure for Plex to catalog - Implemented in v 0.?? ✓
-  
-<span class="underline">Removed from consideration</span>: \~\~Implement
-Movie/TV-Series request feature\~\~  
-\~\~Implement Movie/TV-Series report issue feature\~\~  
+Recommended: Installing [UnSupported Services by Twoure](https://github.com/Twoure/UnSupportedServices.bundle)
+will allow playback via many other [supported hosts](https://github.com/Twoure/UnSupportedServices.bundle/wiki/Host-list).
 
 -----
 
-<span></span><span id="install"></span>
+#ToDo-CA (need updated)
+### Channel Info  
+**Providers**
+1. [FMovies](https://fmovies.to/) 
+2. [G2G](http://xpau.se)
+3. [YesMovies](https://yesmovies.to/) 
+4. [Primewire](http://www.primewire.ag/) 
+5. [ALL-UC](http://www.alluc.ee/)
+6. [FMovies.io](https://www.fmovies.io/) 
+7. [GoGoAnime](https://gogoanime.io) 
+8. [9Anime](https://9anime.to) 
+9. More to come... 
 
-**Installation**:
-
-  - This channel can be installed via
-    [WebTools.bundle](https://github.com/dagalufh/WebTools.bundle) or
-    manually follow the directions below.
-  - [Extract zip file downloaded from github
-    ![](https://img.shields.io/github/release/coder-alpha/FMoviesPlus.bundle.svg?style=flat)](https://github.com/coder-alpha/FMoviesPlus.bundle)
-    to the Plex Media Server
-    [Plug-ins](https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-)
-    folder and rename the folder to FMoviesPlus.bundle. Restart Plex
-    Media Server.
-  - Unix based platforms need to `chown plex:plex -R FMoviesPlus.bundle`
-    after moving it into the
-    [Plug-ins](https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-)
-    directory *(`user:group` may differ by platform)*
-  - Recommended: Installing [UnSupported Services by
-    Twoure](https://github.com/Twoure/UnSupportedServices.bundle) will
-    allow playback via many other [supported
-    hosts](https://github.com/Twoure/UnSupportedServices.bundle/wiki/Host-list).
-
-**Note**: Fix linkchecker on non Windows OS - [Read
-here](https://forums.plex.tv/discussion/comment/1483794/#Comment_1483794)
-**Note**: This channel plugin has a number of its own plugins and
-libraries which can take from a few seconds to a couple of minutes to
-Initialize after Installation or whenever PMS is restarted. \#\#\`Binary
-files installation for OpenLoad and Mega support\` Binary files can be
-download from [here with instructions on
-installation.](https://mega.nz/#F!0vpCyR6D!k22xi7k0hQCm1-LGWOHuGg).
-**Note**: Since these binaries are not distributed with the Channel
-code, anytime you update the Channel version using WebTools/UAS or
-manually the binary files will need to be installed again as well. Once
-installed then follow the instructions below to set their options: -
-<span class="underline">PhantomJS</span> -- Enable Use OpenLoad and
-PhantomJS under the Channel Settings. Using the client you are using for
-playback navigate to FMoviesPlus \> Options \> Device Options and enable
-Use PhatomJS. You need to do this for each playback client. -
-<span class="underline">Cryptodome</span> -- Ensure you have restarted
-the Channel and the host Mega is enabled, shows working and has no
-errors in its display. Some AntiVirus such as Norton seem to flag this
-library.
-
-\#\#\`What are these binary files ?\` -
-[Cryptodome](https://github.com/Legrandin/pycryptodome) : \_PyCryptodome
-is a self-contained Python package of low-level cryptographic
-primitives\_ -- A cryto library required for Host Mega to function. Mega
-only allows downloading files, not streaming. Currently, G2G and ALL-UC
-are the only providers that provide links for Mega. -
-[PhantomJS](http://phantomjs.org/): \_PhantomJS is a headless WebKit
-scriptable with a JavaScript API\_ -- A headless browser that allows
-opening webpages and extracting the final video url required for
-playback. Currently, OpenLoad is the only host utilizing this.
+**Hosts** 
+1. [Google](https://google.com/) \[Streaming, Downloading\] 
+2. [OpenLoad](https://openload.co) \[Streaming, Downloading\] 
+3. [RapidVideo](https://rapidvideo.com) \[Streaming, Downloading\]
+4. [Streamango](https://streamango.com) \[Streaming, Downloading\] 
+5. Direct (supports IMDb) \[Streaming, Downloading\] 
+6. [Mega*](https://mega.nz) \[Downloading*\] (* Requires binary Crypto)
+7. [YouTube](https://www.youtube.com) \[Streaming\] 
+8. via Generic Playback: MyCloud \[Streaming\] 
+9. Many more via the Plex Services \[Streaming\]
 
 -----
 
-New automation routine for reqkey cookie. Details on how to set them up are discussed below. You
-only need 1 of them. Thanks to @Twoure for both the methods. \#\#\`Note:
-Important Please read\` As of v. 0.50 (Nov-2017) the site seems to not
-use the cookie token anymore, though it still has it in its code. I'm
-going to leave that in the channel plugin code incase it is back. So now
-resetting cookie wont dump any token code and also Webhook (hook.io) and
-<span class="underline">Node.Js parts of the code are not being used
-(Automation methods discussed below) and not required</span>. The
-session/cf cookie is still used so Reset Cookie can still fix cookie
-related issues. \#\# \`Method 1: Installing a JRE (Java Runtime Engine)
-like Node.js\` The preferred automation routine for the cookie requires
-a JRE installed on the PMS machine. There are a few other JRE's that
-might work as well but I have only tested this with
-\[Node.js\](https://nodejs.org/en/ "Node.js"). Once installed restart
-your PMS and confirm in your channel log if possible and see the
-following entries to confirm.. 2017-05-16 19:41:23,578 (209c) : DEBUG
-(core:566) - Finished loading plug-in code 2017-05-16 19:41:26,500
-(209c) : INFO (logkit:16) - execjs loaded from v1.1.0 2017-05-16
-19:41:26,500 (209c) : INFO (logkit:16) - execjs using engine: Node.js
-(V8) Then navigate to the Reset Cookie and try a video and check if you
-are still getting the token error. \#\# \`Method 2: Using a webhook url
-- please fork the one below and use your own\` The other automation
-method (primarily where JRE cannot be installed) utilizes a website to
-run a small script to decode (similar to the manual process using
-jsfiddle). It is limited to 1000 request per month with their free plan
-so I request everyone to signup for the free account and fork this
-script
-\[https://hook.io/coder-alpha/test/fork\](https://hook.io/coder-alpha/test/fork
-"https://hook.io/coder-alpha/test/fork") and then enter it under the
-Channel settings/Prefs
-\!\[\](https://us.v-cdn.net/6025034/uploads/editor/fn/s921ifavrqw8.png
-"") Once you have updated the Settings/Prefs with
-<span class="underline">your</span> webhook-url navigate to Reset Cookie
-and then try a video and check if you are still getting the token error.  
-\#\# \`Method 2: Using a webhook url - please fork the one below and use
-your own\` The other automation method (primarily where JRE cannot be
-installed) utilizes a website to run a small script to decode (similar
-to the manual process using jsfiddle). It is limited to 1000 request per
-month with their free plan so I request everyone to signup for the free
-account and fork this script
-\[https://hook.io/coder-alpha/test/fork\](https://hook.io/coder-alpha/test/fork
-"https://hook.io/coder-alpha/test/fork") and then enter it under the
-Channel settings/Prefs
-\!\[\](https://us.v-cdn.net/6025034/uploads/editor/fn/s921ifavrqw8.png
-"") Once you have updated the Settings/Prefs with
-<span class="underline">your</span> webhook-url navigate to Reset Cookie
-and then try a video and check if you are still getting the token error.
-Once you have got one of the above methods working you can set your
-Cache expiry time to 100 (min.). This will fetch new cookies at that
-interval. I think the session cookie are valid for 2 hrs. \#\# \`Method
-3: Manual method using jsfiddle\` **JS Fiddle reqkey cookie value
-decryption page**: https://jsfiddle.net/codyA/cz2zn4h4/embedded/result/
-(Video walkthru in Help menu of the plugin/channel)
-
------
-
-<span></span><span id="info"></span> \#\# \`Channel Info\` \#\#
-\`Providers\` 1. [FMovies](https://fmovies.to/) 2. [G2G](http://xpau.se)
-3. [YesMovies](https://yesmovies.to/) 4.
-[Primewire](http://www.primewire.ag/) 5. [ALL-UC](http://www.alluc.ee/)
-6. [FMovies.io](https://www.fmovies.io/) 7.
-[GoGoAnime](https://gogoanime.io) 8. [9Anime](https://9anime.to) 9. More
-to come... \#\# \`Hosts\` 1. [Google](https://google.com/) \[Streaming,
-Downloading\] 2. [OpenLoad](https://openload.co) \[Streaming,
-Downloading\] 3. [RapidVideo](https://rapidvideo.com) \[Streaming,
-Downloading\] 4. [Streamango](https://streamango.com) \[Streaming,
-Downloading\] 5. Direct (supports IMDb) \[Streaming, Downloading\] 6.
-[Mega](https://mega.nz) \[Downloading\] 7.
-[YouTube](https://www.youtube.com) \[Streaming\] 8. via Generic
-Playback: MyCloud \[Streaming\] 9. Many more via the Plex Services
-\[Streaming\]
-
------
-
-<span></span> **Acknowledgements**:  
-\* \[mrknow\](https://github.com/mrknow) for work on FMovies movie
-sources routine for Kodi \* \[lambda81\](https://github.com/lambda81)
-for HTTP Request routine for SSL/Alternate lambdalib for Kodi \*
-\[youtube-dl\](https://github.com/rg3/youtube-dl) for previous work on
-OpenLoad scraper \*
-\[coryo123\](https://forums.plex.tv/discussion/194503) for
-DumbTools-for-Plex \* \[Twoure\](https://github.com/Twoure) for valuable
-technical insights and suggestions for JS routines Code based/ported
-from Specto and Exodus (Kodi addons)
+**Acknowledgements**:  
+* [mrknow](https://github.com/mrknow) for work on FMovies movie sources routine for Kodi 
+* [lambda81](https://github.com/lambda81) for HTTP Request routine for SSL/Alternate lambdalib for Kodi 
+* [youtube-dl](https://github.com/rg3/youtube-dl) for previous work on OpenLoad scraper 
+* [coryo123](https://forums.plex.tv/discussion/194503) for DumbTools-for-Plex 
+* [Twoure](https://github.com/Twoure) for valuable technical insights and suggestions for JS routines 
+* Code based/ported from Specto and Exodus (Kodi addons)
