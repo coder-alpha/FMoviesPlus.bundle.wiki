@@ -52,36 +52,50 @@ A Plex Plug-in that allows access to High Quality Movies & TV-Series, Documentar
 
 -----
 
-#ToDo-CA (need updated)
 ### Channel Info  
 **Providers**
-1. [FMovies](https://fmovies.to/) 
-2. [G2G](http://xpau.se)
-3. [YesMovies](https://yesmovies.to/) 
-4. [Primewire](http://www.primewire.ag/) 
-5. [ALL-UC](http://www.alluc.ee/)
-6. [FMovies.io](https://www.fmovies.io/) 
-7. [GoGoAnime](https://gogoanime.io) 
-8. [9Anime](https://9anime.to) 
-9. More to come... 
+
+Active
+01. [FMovies](https://fmovies.to)
+02. [G2G](http://xpau.se)
+03. [Primewire](http://www.primewire.ag) 
+04. [FMovies.io](https://www.fmovies.io)
+05. [GoWatchSeries](https://gowatchseries.co)
+06. [GoGoAnime](https://gogoanime.io) 
+07. [9Anime](https://9anime.to)
+08. [3D Online Films](https://3donlinefilms.com)
+09. [C Movies HD](http://cmovieshd.net)
+10. [Documentary Area](http://documentaryarea.com)
+11. [Flixanity](https://flixanity.site) (required login info. set under Prefs.)
+12. [IMDb](https://www.imdb.com)
+
+Disabled
+01. [YesMovies](https://yesmovies.to)
 
 **Hosts** 
-1. [Google](https://google.com/) \[Streaming, Downloading\] 
-2. [OpenLoad](https://openload.co) \[Streaming, Downloading\] 
-3. [RapidVideo](https://rapidvideo.com) \[Streaming, Downloading\]
-4. [Streamango](https://streamango.com) \[Streaming, Downloading\] 
-5. Direct (supports IMDb) \[Streaming, Downloading\] 
-6. [Mega*](https://mega.nz) \[Downloading*\] (* Requires binary Crypto)
-7. [YouTube](https://www.youtube.com) \[Streaming\] 
-8. via Generic Playback: MyCloud \[Streaming\] 
-9. Many more via the Plex Services \[Streaming\]
+01. [Google](https://google.com/) \[Streaming, Downloading\] 
+02. [OpenLoad](https://openload.co) \[Streaming, Downloading\] 
+03. [RapidVideo](https://rapidvideo.com) \[Streaming, Downloading\]
+04. [Streamango](https://streamango.com) \[Streaming, Downloading\]
+05. [Vidcloud](https://vidcloud.icu) \[Streaming, Downloading\]
+06. [Vidnode](https://vidnode.com) \[Streaming, Downloading\]
+07. Direct (supports multiple file hosts) \[Streaming, Downloading\] 
+08. [Mega*](https://mega.nz) \[Downloading*\] (* Requires binary Crypto)
+09. [YouTube](https://www.youtube.com) \[Streaming\] 
+10. via Generic Playback \[Streaming\] 
+11. Many more via the Plex Services Playback \[Streaming\]
+
+**Direct Search (View/Download) under Options > Tools**
+1. Using OpenLoad ID
+2. Using IMDb ID (requires [VideoSpider Account](https://videospider.in/account.php) for API & Secret Key in the `api_key:secret_key` format under Prefs. )
 
 -----
 
-**Acknowledgements**:  
+**Acknowledgements & Thanks**:  
 * [mrknow](https://github.com/mrknow) for work on FMovies movie sources routine for Kodi 
 * [lambda81](https://github.com/lambda81) for HTTP Request routine for SSL/Alternate lambdalib for Kodi 
 * [youtube-dl](https://github.com/rg3/youtube-dl) for previous work on OpenLoad scraper 
 * [coryo123](https://forums.plex.tv/discussion/194503) for DumbTools-for-Plex 
 * [Twoure](https://github.com/Twoure) for valuable technical insights and suggestions for JS routines 
+* [JamminR](JamminR) & [OldPapa](https://github.com/Oldpapa) for Documentation & Support
 * Code based/ported from Specto and Exodus (Kodi addons)
