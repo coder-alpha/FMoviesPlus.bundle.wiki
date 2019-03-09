@@ -86,8 +86,8 @@ Disabled
 11. Many more via the Plex Services Playback \[Streaming\]
 
 **Direct Search (View/Download) under Options > Tools**
-1. Using OpenLoad ID
-2. Using IMDb ID (requires [VideoSpider Account](https://videospider.in/account.php) for API & Secret Key in the `api_key:secret_key` format under Prefs. )
+1. Using IMDb ID (50 free uses per day are included, additional requires [VideoSpider Account](https://videospider.in/account.php) for API & Secret Key in the `api_key:secret_key` format under Prefs.)
+2. Using OpenLoad ID
 
 -----
 
@@ -97,5 +97,5 @@ Disabled
 * [youtube-dl](https://github.com/rg3/youtube-dl) for previous work on OpenLoad scraper 
 * [coryo123](https://forums.plex.tv/discussion/194503) for DumbTools-for-Plex 
 * [Twoure](https://github.com/Twoure) for valuable technical insights and suggestions for JS routines 
-* [JamminR](JamminR) & [OldPapa](https://github.com/Oldpapa) for Documentation & Support
+* [JamminR](https://github.com/JamminR) & [OldPapa](https://github.com/Oldpapa) for Documentation & Support
 * Code based/ported from Specto and Exodus (Kodi addons)
