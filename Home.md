@@ -70,7 +70,14 @@ Active
 12. [IMDb](https://www.imdb.com)
 
 Disabled
-01. [YesMovies](https://yesmovies.to)
+01. [YesMovies](https://yesmovies.to) (temp. down - requires updated cloudflare lib.)
+02. [YesMovie](https://yesmovies.gg) (temp. down - site slow/520 error)
+03. [Ganool](https://ganol.movie) (temp. down - new [site](https://ganool123.com) requires update to Provider plugin code)
+04. [TrailerAddict](https://www.traileraddict.com) (temp. down - requires update to Provider plugin code - site bans IP like crazy)
+05. [iTunes Movie Trailers](https://trailers.apple.com) (temp. down - requires update to Provider plugin code)
+06. <s>ALL-UC</s> (permanently down - website gone)
+
+Note: Please feel free to suggest good reliable websites or contribute code
 
 **Hosts** 
 01. [Google](https://google.com/) \[Streaming, Downloading\] 
