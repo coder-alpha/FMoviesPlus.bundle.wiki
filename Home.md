@@ -103,9 +103,11 @@ Note: Please feel free to suggest good reliable websites or contribute code
 * [lambda81](https://github.com/lambda81) for HTTP Request routine for SSL/Alternate lambdalib for Kodi 
 * [youtube-dl](https://github.com/rg3/youtube-dl) for previous work on OpenLoad scraper 
 * [coryo123](https://forums.plex.tv/discussion/194503) for DumbTools-for-Plex 
-* [Twoure](https://github.com/Twoure) for valuable technical insights and suggestions for JS routines 
+* [Twoure](https://github.com/Twoure) for valuable technical insights and suggestions for JS routines
+* [mikew](https://github.com/mikew) for SS-Plex the inspiration for the Downloader
+* [Pip Longrun](https://github.com/piplongrun) for TrailerAddict API support & other trailer agents
 * [JamminR](https://github.com/JamminR) & [OldPapa](https://github.com/Oldpapa) for Documentation & Support
-* Code based/ported from Specto and Exodus (Kodi addons)
+* Parts of the code based/ported from Specto and Exodus (Kodi addons)
 
 -----
 [![Donate & Support](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=3T3FQDKDZHZ9L)
