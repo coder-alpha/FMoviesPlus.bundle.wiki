@@ -106,3 +106,6 @@ Note: Please feel free to suggest good reliable websites or contribute code
 * [Twoure](https://github.com/Twoure) for valuable technical insights and suggestions for JS routines 
 * [JamminR](https://github.com/JamminR) & [OldPapa](https://github.com/Oldpapa) for Documentation & Support
 * Code based/ported from Specto and Exodus (Kodi addons)
+
+-----
+[![Donate & Support](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=3T3FQDKDZHZ9L)
